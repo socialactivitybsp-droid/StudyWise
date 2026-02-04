@@ -1,0 +1,77 @@
+.panel {
+  position: fixed;
+  left: -360px;
+  top: 0;
+  width: 320px;
+  height: 100%;
+  padding: 18px;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: left 0.28s ease;
+  box-shadow: 6px 0 28px rgba(0, 0, 0, 0.25);
+  border-right: 1px solid rgba(0, 0, 0, 0.06);
+  background: var(--panel);
+}
+
+.open {
+  left: 0;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.subhead {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.textarea {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(0, 0, 0, 0.02);
+  color: var(--text);
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.timestampButton {
+  background: #3b82f6;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.exportButton,
+.closeButton {
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: var(--card);
+  color: var(--text);
+}
+
+@media (max-width: 880px) {
+  .panel {
+    width: 90%;
+    left: -110%;
+  }
+
+  .open {
+    left: 6%;
+  }
+}

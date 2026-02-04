@@ -1,0 +1,72 @@
+:root {
+  --bg: #eef1f4;
+  --card: #ffffff;
+  --panel: #f6f7f9;
+  --text: #15202b;
+  --muted: #536070;
+  --accent: #2563eb;
+  --success: #10b981;
+  --danger: #ef4444;
+  --shadow: rgba(16, 24, 40, 0.06);
+}
+
+body.dark {
+  --bg: #0b1220;
+  --card: #0f1724;
+  --panel: #111827;
+  --text: #e6eef8;
+  --muted: #9fb0cc;
+  --accent: #facc15;
+  --shadow: rgba(255, 255, 255, 0.03);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus,
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+body.whiteboard-open .main-card {
+  visibility: hidden;
+  opacity: 0.1;
+  pointer-events: none;
+  transform: scale(0.999);
+}

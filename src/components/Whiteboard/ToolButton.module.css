@@ -1,0 +1,21 @@
+.button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.default {
+  background: var(--accent);
+  color: #000000;
+}
+
+.secondary {
+  background: #e6eefc;
+  color: #012;
+}
+
+.active {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
