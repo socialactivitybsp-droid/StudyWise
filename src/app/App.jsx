@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Header from '../components/Header/Header.jsx';
+import ApiPulse from '../components/ApiPulse/ApiPulse.jsx';
 import NotesPanel from '../components/NotesPanel/NotesPanel.jsx';
 import PdfViewer from '../components/PdfViewer/PdfViewer.jsx';
 import VideoViewer from '../components/VideoViewer/VideoViewer.jsx';
@@ -107,6 +108,7 @@ export default function App() {
           onToggleWhiteboard={() => setWhiteboardOpen((prev) => !prev)}
         />
         <main className={styles.wrap}>
+          <ApiPulse />
           <section className={`${styles.card} main-card`}>
             {viewerContent}
           </section>
