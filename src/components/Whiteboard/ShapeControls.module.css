@@ -1,0 +1,9 @@
+.section {
+  margin-top: 10px;
+}
+
+.label {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
